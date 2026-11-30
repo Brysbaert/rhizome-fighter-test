@@ -99,10 +99,20 @@
     "duree": 2.0,
     "vitesse": 0.0000000307879853481569
   },
+  "quatre_pattes": {
+    "boucle": true,
+    "duree": 0.666666666666667,
+    "vitesse": 1.06394031422731
+  },
   "roll": {
     "boucle": false,
     "duree": 1.16666666666667,
     "vitesse": 2.34283338882487
+  },
+  "ruade": {
+    "boucle": false,
+    "duree": 2.87669515669516,
+    "vitesse": 0.0
   },
   "uppercut": {
     "boucle": false,
