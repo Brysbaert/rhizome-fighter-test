@@ -61,7 +61,7 @@
   },
   "idle": {
     "boucle": true,
-    "duree": 3.3,
+    "duree": 2.4,
     "vitesse": 0.0
   },
   "jump": {
@@ -126,13 +126,13 @@
   },
   "walk_backward": {
     "boucle": true,
-    "duree": 0.8,
-    "vitesse": 0.385266912012505
+    "duree": 0.75,
+    "vitesse": 0.321224640155661
   },
   "walk_forward": {
     "boucle": true,
-    "duree": 1.0,
-    "vitesse": 0.281771046302092
+    "duree": 0.85,
+    "vitesse": 0.301148100145932
   },
   "win": {
     "boucle": true,
