@@ -4692,7 +4692,7 @@ uniform float temps;
             aria-label="Cadeau : gagne un match avec ${g(e)} pour l'ouvrir">
             <img class="sel-vignette-portrait" src="${s}vignette_cadeau.webp" alt="" draggable="false"><span class="sel-vignette-nom">Cadeau</span>
           </button>`:f(n)?`
-          <button class="sel-vignette" type="button" data-index="${n}" aria-label="${c(e).nom}" style="--sil: ${l(e)}">
+          <button class="sel-vignette${Gw(c(e))?` a-badge`:``}" type="button" data-index="${n}" aria-label="${c(e).nom}" style="--sil: ${l(e)}">
             ${u(e)}<span class="sel-vignette-nom${c(e).nom.length>11?` long`:``}">${c(e).nom}</span>${Gw(c(e))?`<span class="sel-nouveau">Nouveau !</span>`:``}
           </button>`:`
           <button class="sel-vignette verrou" type="button" data-index="${n}" aria-disabled="true"
