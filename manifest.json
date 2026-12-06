@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Rhizome Fighter",
+  "short_name": "Rhizome Fighter",
+  "description": "Le jeu de combat de Rhizome IT",
+  "lang": "fr",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#081331",
+  "theme_color": "#081331",
+  "icons": [
+    { "src": "icone_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone_512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
